@@ -6,13 +6,13 @@ import smtplib
 from email.mime.text import MIMEText
 import os
 from dotenv import load_dotenv
-dotenv_path = (r"C:\Users\vinay\OneDrive\Desktop\SmartSkies\Key.env")
+
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+dotenv_path = os.path.join(BASE_DIR, "Key.env")
 load_dotenv(dotenv_path=dotenv_path)
 
-print("SECRET_KEY:", os.getenv("SECRET_KEY"))
-print("API_KEY:", os.getenv("API_KEY"))
-print("EMAIL_USER:", os.getenv("EMAIL_USER"))
-print("EMAIL_PASS:", os.getenv("EMAIL_PASS"))
+
 
 
 app = Flask(__name__)
